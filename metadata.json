@@ -1,0 +1,6 @@
+{
+  "name": "Boda",
+  "description": "All-in-one media app with vertical Reels video player, Photos gallery and 7-tab editor, MP3 music player, custom 360-degree theme engine, real Android permissions, MediaStore scanning, background audio playback, and Picture-in-Picture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
